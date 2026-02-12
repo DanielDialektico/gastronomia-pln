@@ -1,0 +1,9 @@
+﻿country,average_rank,top_5_words,top_5_dishes
+China,2.0,"[('regional', 2), ('diverso', 1), ('incomparable', 1), ('arraigado', 1), ('inmenso', 1)]","[('pato_pekin', 4), ('dim_sum', 3), ('mapo_tofu', 2), ('hot_pot sichuan', 1), ('cerdo estofado dongpo', 1)]"
+Italia,2.4,"[('alta_calidad', 4), ('regional', 3), ('cultural', 3), ('internacional', 3), ('arraigado', 3)]","[('pizza_napoletana', 10), ('tiramisú', 7), ('risotto', 6), ('lasaña', 3), ('osso buco', 3)]"
+Francia,2.4444444444444446,"[('internacional', 4), ('occidental', 3), ('patrimonio_cultural_inmaterial', 2), ('codificado', 2), ('ligado', 2)]","[('croissant', 8), ('coq_au_vin', 8), ('boeuf_bourguignon', 4), ('bouillabaisse', 4), ('ratatouille', 4)]"
+Japón,3.0,"[('cultural', 6), ('único', 3), ('ligado', 3), ('significativo', 2), ('internacional', 2)]","[('ramen', 10), ('tempura', 10), ('sushi', 8), ('kaiseki', 3), ('wagyu', 2)]"
+México,3.111111111111111,"[('culinario', 5), ('cultural', 5), ('patrimonio_cultural_inmaterial', 4), ('reconocido', 3), ('accesible', 3)]","[('tacos_al_pastor', 6), ('pozole', 6), ('tamal', 5), ('chiles_en_nogada', 5), ('mole poblano', 4)]"
+India,4.666666666666667,"[('cultural', 2), ('cotidiano', 2), ('callejero', 2), ('gran_diversidad_culinaria', 1), ('basado', 1)]","[('biryani', 2), ('masala dós', 2), ('pollo curry', 2), ('butter chicken', 1), ('gulab jamun', 1)]"
+Tailandia,4.75,"[('ácido', 3), ('único', 2), ('internacional', 2), ('salado', 1), ('picante', 1)]","[('pad_thai', 4), ('tom_yum goong', 2), ('som_tam', 2), ('greir curry gaeng keow wan', 1), ('tom_yum', 1)]"
+Perú,5.0,"[('español', 1), ('africano', 1), ('asiático', 1), ('técnico', 1), ('innovadora', 1)]","[('ceviche', 1), ('lomo saltado', 1), ('causa', 1), ('ají gallina', 1), ('pisco sour', 1)]"

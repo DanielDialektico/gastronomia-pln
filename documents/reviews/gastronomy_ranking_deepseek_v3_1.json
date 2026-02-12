@@ -1,0 +1,56 @@
+{
+  "ai_name": "Deepseek V3.1",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "Italia",
+      "reasons": "Excepcional identidad cultural y accesibilidad cotidiana, con una profunda conexión con los ingredientes regionales. Tiene una inmensa influencia internacional y ofrece una experiencia sensorial poderosa y reconfortante mediante platos simples y de alta calidad.",
+      "dishes": [
+        "Pizza napolitana",
+        "Cacio e Pepe",
+        "Risotto alla Milanese"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "Japón",
+      "reasons": "Calidad técnica y precisión inigualables, desde el sushi hasta el kaiseki. Ofrece una experiencia sensorial única que enfatiza el umami y la estética visual. Su identidad cultural está profundamente ligada a la estacionalidad y al respeto por los ingredientes, con una influencia internacional significativa.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Tempura"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "México",
+      "reasons": "Extraordinaria diversidad culinaria y profunda identidad cultural con tradiciones ancestrales como la nixtamalización. Ofrece una experiencia sensorial intensa con salsas y sabores complejos. Su accesibilidad cotidiana se refleja en la vibrante cultura de comida callejera y mercados.",
+      "dishes": [
+        "Mole",
+        "Tacos al pastor",
+        "Chiles en nogada"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Francia",
+      "reasons": "Calidad técnica fundamental y un sistema culinario codificado que ha dado forma a la cocina mundial, mostrando gran influencia internacional. Su identidad cultural está ligada al terruño y a la tradición gastronómica, ofreciendo experiencias sensoriales refinadas y reconfortantes.",
+      "dishes": [
+        "Coq au vin",
+        "Boeuf Bourguignon",
+        "Croissants"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "Tailandia",
+      "reasons": "Un equilibrio perfecto entre sabores dulces, ácidos, salados, picantes y amargos crea una experiencia sensorial vibrante y única. Posee gran accesibilidad cotidiana a través de su cultura de comida callejera y muestra amplia diversidad culinaria regional. Su influencia internacional continúa creciendo rápidamente.",
+      "dishes": [
+        "Tom Yum Goong",
+        "Pad Thai",
+        "Green Curry (Gaeng Keow Wan)"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

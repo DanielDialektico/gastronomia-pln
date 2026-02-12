@@ -1,0 +1,61 @@
+{
+  "ai_name": "Kimi K2",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "Italia",
+      "reasons": "Diversidad culinaria sin igual (más de 20 cocinas regionales), omnipresencia global (la pizza y la pasta son alimentos básicos en todo el mundo), técnica impecable (al dente, emulsión de risotto), cultura profundamente arraigada (leyes alimentarias D.O.P.) y precios asequibles para todos los días, desde porciones en la calle hasta trattorias.",
+      "dishes": [
+        "Pizza napolitana",
+        "Tagliatelle al ragù de Emilia-Romaña",
+        "Arancini sicilianos",
+        "Pesto de Liguria"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "China",
+      "reasons": "Ocho cocinas clásicas, 3000 años de tradición gastronómica, técnica inigualable (wok hei, estofado rojo, pliegues del dim sum), integración cultural total (comida = medicina) y omnipresencia desde los puestos callejeros hasta los salones de banquetes.",
+      "dishes": [
+        "Pato a la pequinés",
+        "Mapo tofu de Sichuan",
+        "Har gow cantonés",
+        "Carpa agridulce de Shandong"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Francia",
+      "reasons": "Alta cocina codificada (salsas madre, sistema de brigada), vocabulario culinario global (mise en place, sous-vide), diversidad impulsada por el terruño, comidas ritualizadas y clásicos de bistró a cualquier precio.",
+      "dishes": [
+        "Coq au vin",
+        "Croissant",
+        "Bouillabaisse",
+        "Tarte Tatin"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Japón",
+      "reasons": "Precisión (trabajo con el cuchillo, capas de umami), estética kaiseki estacional, boom mundial del sushi, identidad cultural (espíritu shokunin) y ramen accesible/onigiri de las tiendas de conveniencia.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Tempura",
+        "Bacalao negro marinado en miso"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "India",
+      "reasons": "Amplia variedad de especias (masalas), universos culinarios vegetarianos y cárnicos, antiguo vínculo con el ayurveda, auge del curry en la diáspora y desde el asequible chaat callejero hasta los biryanis reales.",
+      "dishes": [
+        "Biryani de Hyderabad",
+        "Pollo al curry",
+        "Masala dosa",
+        "Laal maas de Rajastán"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

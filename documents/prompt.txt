@@ -1,0 +1,14 @@
+Consider the following evaluation points for a country's cuisine:
+1. Culinary diversity: evaluates the variety of ingredients, techniques, and traditional dishes, as well as cultural depth and gastronomic versatility.
+2. International influence: measures the global reach of the cuisine, its recognition and adoption in other countries.
+3. Technical quality: analyzes culinary mastery, refinement of techniques, innovation, and precision in preparation.
+4. Cultural identity: considers tradition, history, symbolic values, and the relationship with the natural environment.
+5. Sensory experience: evaluates the taste, smell, visual, and emotional impact of the food.
+6. Everyday accessibility: measures the presence of the cuisine in everyday life, its affordability, and its social roots.
+
+Using these criteria, create a list of the five countries with the best cuisines in the world. Add the following to each item on the list:
+-Country.
+-Reasons why it has been added to the list of best cuisines.
+-Most notable dishes.
+
+Be brief and direct in your descriptions.

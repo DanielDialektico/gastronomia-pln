@@ -1,0 +1,66 @@
+{
+  "ai_name": "Qwen 3 Max",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "México",
+      "reasons": "Alta diversidad culinaria con ingredientes nativos (maíz, chiles, cacao), fuerte identidad cultural arraigada en tradiciones prehispánicas y coloniales, reconocimiento internacional (Patrimonio Cultural Inmaterial de la UNESCO), y una experiencia sensorial intensa. Su gastronomía es accesible en todos los niveles sociales.",
+      "dishes": [
+        "Mole poblano",
+        "Tacos al pastor",
+        "Tamales",
+        "Pozole",
+        "Cochinita pibil"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "Francia",
+      "reasons": "Excelencia técnica reconocida globalmente, base de la alta cocina occidental, gran influencia internacional y refinamiento en técnicas y presentación. Combina tradición con innovación y ofrece una experiencia sensorial sofisticada.",
+      "dishes": [
+        "Coq au vin",
+        "Bouillabaisse",
+        "Ratatouille",
+        "Croissant",
+        "Quiche lorraine"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Japón",
+      "reasons": "Precisión técnica extrema, equilibrio sensorial y estético, profunda identidad cultural vinculada a la estacionalidad y la naturaleza. Alta influencia global (sushi, ramen) y accesibilidad desde lo cotidiano hasta lo ceremonial.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Tempura",
+        "Okonomiyaki",
+        "Kaiseki"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Italia",
+      "reasons": "Diversidad regional marcada, ingredientes simples de alta calidad, identidad cultural fuerte ligada a la familia y la tierra. Gran accesibilidad y presencia global (pizza, pasta), con una experiencia sensorial cálida y reconfortante.",
+      "dishes": [
+        "Pizza napolitana",
+        "Pasta alla carbonara",
+        "Risotto",
+        "Tiramisú",
+        "Osso buco"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "Tailandia",
+      "reasons": "Equilibrio perfecto entre sabores (dulce, salado, ácido, picante), diversidad regional (norte, sur, isan, centro), fuerte identidad cultural y creciente influencia internacional. Gastronomía vibrante, accesible y profundamente arraigada en la vida diaria.",
+      "dishes": [
+        "Pad thai",
+        "Tom yum goong",
+        "Green curry",
+        "Som tam",
+        "Mango sticky rice"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

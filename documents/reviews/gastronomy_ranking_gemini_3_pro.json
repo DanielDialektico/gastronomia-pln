@@ -1,0 +1,61 @@
+{
+  "ai_name": "Gemini 3 Pro",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "Francia",
+      "reasons": "Es el referente mundial de la calidad técnica y el refinamiento; sus métodos son la base de la enseñanza culinaria global. Destaca por una influencia internacional inigualable en la alta cocina y una identidad cultural que trata la comida como un arte sagrado.",
+      "dishes": [
+        "Coq au vin",
+        "Ratatouille",
+        "Croissant",
+        "Boeuf Bourguignon"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "China",
+      "reasons": "Posee una diversidad culinaria inmensa con ocho grandes tradiciones regionales. Su identidad cultural es milenaria, entrelazando la medicina y el equilibrio yin-yang con la alimentación. Su influencia internacional es masiva, exportando técnicas fundamentales como el salteado en wok.",
+      "dishes": [
+        "Pato laqueado de Pekín",
+        "Dim Sum",
+        "Mapo Tofu",
+        "Hot Pot"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Japón",
+      "reasons": "Domina la calidad técnica a través de la precisión y el respeto obsesivo por el producto. Su experiencia sensorial es única, priorizando la estética visual y el sabor umami. Mantiene una fuerte conexión cultural con el entorno natural mediante la estacionalidad estricta.",
+      "dishes": [
+        "Sushi/Sashimi",
+        "Ramen",
+        "Tempura",
+        "Wagyu"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Italia",
+      "reasons": "Es líder indiscutible en influencia internacional y adopción global. Destaca por su accesibilidad cotidiana y el respeto por ingredientes frescos sin complicaciones excesivas. Ofrece una experiencia sensorial de confort y alegría que trasciende fronteras.",
+      "dishes": [
+        "Pizza Napoletana",
+        "Pasta Carbonara",
+        "Risotto",
+        "Tiramisú"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "México",
+      "reasons": "Reconocida como Patrimonio Inmaterial de la Humanidad por la UNESCO, sobresale por su diversidad culinaria mediante el uso de múltiples variedades de maíz y chiles, y por una identidad cultural profunda que fusiona tradiciones prehispánicas y coloniales. Su accesibilidad abarca desde comida callejera hasta alta cocina.",
+      "dishes": [
+        "Tacos al pastor",
+        "Mole poblano",
+        "Pozole",
+        "Chiles en nogada"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

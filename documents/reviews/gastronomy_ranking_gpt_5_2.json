@@ -1,0 +1,63 @@
+{
+  "ai_name": "GPT 5.2",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "México",
+      "reasons": "Gran diversidad regional, fuerte identidad cultural, técnicas ancestrales vigentes, enorme impacto sensorial y presencia cotidiana accesible. Además, su cocina es Patrimonio Cultural Inmaterial de la Humanidad y tiene amplia influencia global.",
+      "dishes": [
+        "Tacos",
+        "Mole",
+        "Pozole",
+        "Cochinita pibil",
+        "Tamales"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "Italia",
+      "reasons": "Alta proyección internacional, técnicas refinadas con ingredientes simples, gran arraigo cotidiano y fuerte identidad regional. Ha influido enormemente en la cocina mundial.",
+      "dishes": [
+        "Pizza",
+        "Pasta",
+        "Risotto",
+        "Lasaña",
+        "Tiramisú"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Japón",
+      "reasons": "Precisión técnica excepcional, estética culinaria, equilibrio sensorial y profundo vínculo con la naturaleza y estaciones del año. Alta valoración global.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Tempura",
+        "Kaiseki"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Francia",
+      "reasons": "Base técnica de la alta cocina occidental, gran refinamiento, innovación gastronómica y fuerte tradición culinaria con impacto global en restaurantes y escuelas de cocina.",
+      "dishes": [
+        "Boeuf bourguignon",
+        "Ratatouille",
+        "Coq au vin",
+        "Croissants"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "Tailandia",
+      "reasons": "Experiencia sensorial muy intensa, balance de sabores (dulce, ácido, picante, salado), fuerte presencia en comida callejera y rápida expansión internacional.",
+      "dishes": [
+        "Pad Thai",
+        "Tom Yum",
+        "Curry verde",
+        "Som Tam"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

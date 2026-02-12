@@ -1,0 +1,67 @@
+{
+  "ai_name": "Claude Sonnet 4.5",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "China",
+      "reasons": "La cocina china es la más diversa del planeta, con ocho grandes tradiciones regionales y miles de ingredientes y técnicas milenarias que abarcan desde la fritura en wok hasta la cocción al vapor. Su influencia global es incomparable y está profundamente arraigada en la vida cotidiana y en la filosofía cultural del país.",
+      "dishes": [
+        "Pato Pekín",
+        "Dim sum",
+        "Hot pot sichuan",
+        "Cerdo estofado Dongpo",
+        "Fideos dan dan"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "Francia",
+      "reasons": "Cuna de la alta cocina moderna, Francia definió estándares culinarios internacionales combinando precisión técnica, fuerte tradición regional y una cultura gastronómica profundamente enraizada. Su gastronomía es reconocida por la UNESCO como Patrimonio Cultural Inmaterial.",
+      "dishes": [
+        "Boeuf bourguignon",
+        "Bouillabaisse",
+        "Foie gras",
+        "Croissant",
+        "Coq au vin"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Japón",
+      "reasons": "La cocina japonesa destaca por su refinamiento extremo, respeto por el ingrediente y capacidad de elevar lo simple a lo sublime. Posee la mayor concentración de restaurantes con estrellas Michelin y una identidad culinaria coherente y profundamente cultural.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Kaiseki",
+        "Tempura",
+        "Wagyu",
+        "Soba"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "México",
+      "reasons": "Reconocida como Patrimonio Cultural Inmaterial por la UNESCO desde 2010, la gastronomía mexicana sobresale por su herencia prehispánica, biodiversidad de ingredientes y profundidad simbólica en sus preparaciones, además de una fuerte presencia cotidiana y social.",
+      "dishes": [
+        "Mole negro",
+        "Tacos al pastor",
+        "Pozole",
+        "Tamales",
+        "Chiles en nogada"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "Italia",
+      "reasons": "La cocina italiana combina una fuerte identidad regional con ingredientes de altísima calidad y una filosofía de sencillez que produce resultados extraordinarios. Su influencia global es enorme y su presencia cotidiana la hace ampliamente accesible.",
+      "dishes": [
+        "Pasta cacio e pepe",
+        "Pizza napolitana",
+        "Risotto",
+        "Ossobuco",
+        "Tiramisú"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

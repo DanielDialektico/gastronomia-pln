@@ -1,0 +1,61 @@
+{
+  "ai_name": "Grok 4",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "Italia",
+      "reasons": "Gran diversidad culinaria basada en ingredientes frescos y técnicas regionales variadas como pastas, risottos y pizzas. Posee enorme influencia internacional con platos adoptados globalmente. Destaca por su calidad técnica en la simplicidad y precisión culinaria, fuerte identidad cultural ligada a la familia y la agricultura, una experiencia sensorial intensa y emocional, y alta accesibilidad cotidiana mediante platos presentes en la vida diaria.",
+      "dishes": [
+        "Pizza napolitana",
+        "Lasaña",
+        "Risotto alla milanese",
+        "Tiramisú"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "México",
+      "reasons": "Extraordinaria diversidad culinaria con ingredientes autóctonos como maíz, chile y cacao y técnicas prehispánicas. Posee amplia influencia internacional con platos reconocidos globalmente. Su calidad técnica se refleja en la complejidad de salsas y equilibrio de sabores, fuerte identidad cultural vinculada a tradiciones indígenas y festividades, vibrante experiencia sensorial y gran accesibilidad cotidiana mediante comida callejera y casera.",
+      "dishes": [
+        "Tacos al pastor",
+        "Mole poblano",
+        "Tamales",
+        "Chiles en nogada"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Francia",
+      "reasons": "Amplia diversidad culinaria con gran variedad de quesos, vinos y platos regionales. Tiene enorme influencia internacional como base de la alta cocina mundial. Destaca por su calidad técnica mediante técnicas refinadas, fuerte identidad cultural ligada a la historia gastronómica y la innovación, sofisticada experiencia sensorial y gran presencia cotidiana de panadería y pastelería en la vida diaria.",
+      "dishes": [
+        "Coq au vin",
+        "Croissant",
+        "Crème brûlée",
+        "Bouillabaisse"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Japón",
+      "reasons": "Diversidad culinaria basada en ingredientes frescos y técnicas precisas como sushi y tempura. Posee gran influencia internacional mediante la popularidad global del sushi y ramen. Destaca por su perfección técnica en cortes y equilibrio umami, fuerte identidad cultural ligada a la filosofía zen y la naturaleza, experiencia sensorial estética y delicada, y amplia accesibilidad cotidiana mediante bentos y comida callejera.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Tempura",
+        "Wagashi"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "India",
+      "reasons": "Gran diversidad culinaria basada en especias variadas y cocinas regionales vegetarianas y no vegetarianas. Posee amplia influencia internacional mediante platos como curry y tandoori. Destaca por su complejidad técnica en mezclas de especias y cocciones lentas, fuerte identidad cultural con tradiciones milenarias y religiosas, intensa experiencia sensorial y amplia accesibilidad cotidiana mediante comida casera y callejera.",
+      "dishes": [
+        "Butter chicken",
+        "Biryani",
+        "Masala dosa",
+        "Gulab jamun"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

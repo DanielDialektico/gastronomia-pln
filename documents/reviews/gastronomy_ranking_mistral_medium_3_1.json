@@ -1,0 +1,66 @@
+{
+  "ai_name": "Mistral Medium 3.1",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "Japón",
+      "reasons": "Calidad técnica y precisión inigualables (por ejemplo, el sushi o el kaiseki), profunda identidad cultural ligada a la estacionalidad y la naturaleza, y una experiencia sensorial que equilibra el umami, la textura y la presentación. Su gastronomía tiene influencia mundial y es accesible en la vida cotidiana.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Tempura",
+        "Okonomiyaki",
+        "Ternera wagyu"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "México",
+      "reasons": "Extraordinaria diversidad culinaria con raíces antiguas (mesoamericanas, españolas y otras), experiencias sensoriales vibrantes (picante, ahumado, fresco) y una fuerte identidad cultural. La cocina mexicana está incluida en la lista de la UNESCO y es muy apreciada a nivel internacional.",
+      "dishes": [
+        "Tacos al pastor",
+        "Mole",
+        "Pozole",
+        "Chiles en nogada",
+        "Tamales"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Italia",
+      "reasons": "Influencia global y accesibilidad, con diversidad regional (norte frente a sur) y un enfoque en ingredientes sencillos y de alta calidad. La cocina italiana está profundamente arraigada en la vida cotidiana y la identidad cultural.",
+      "dishes": [
+        "Pizza",
+        "Pasta (carbonara, ragú)",
+        "Risotto",
+        "Osso buco",
+        "Tiramisú"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "India",
+      "reasons": "Diversidad sin igual en ingredientes, técnicas y sabores (las cocinas regionales varían enormemente), ricas raíces culturales e históricas, y una explosión sensorial de especias y texturas. La comida india es tanto cotidiana como festiva.",
+      "dishes": [
+        "Pollo al curry",
+        "Biryani",
+        "Dosa",
+        "Masala chai",
+        "Samosas"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "Perú",
+      "reasons": "Fusión de influencias indígenas, españolas, africanas y asiáticas (cocina nikkei), técnicas innovadoras y una fuerte conexión con la biodiversidad local. La cocina peruana está ganando rápidamente reconocimiento internacional.",
+      "dishes": [
+        "Ceviche",
+        "Lomo saltado",
+        "Causa",
+        "Ají de gallina",
+        "Pisco sour"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

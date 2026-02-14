@@ -1,0 +1,65 @@
+{
+  "ai_name": "Llama 4",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "Francia",
+      "reasons": "La cocina francesa es reconocida por su diversidad, finura y refinamiento, con especialidades regionales que destacan productos de alta calidad. Su influencia internacional es notable, siendo considerada patrimonio cultural inmaterial por la UNESCO.",
+      "dishes": [
+        "Bœuf bourguignon",
+        "Cassoulet",
+        "Ratatouille",
+        "Tartiflette"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "Italia",
+      "reasons": "La cocina italiana es famosa por su variedad de pastas, pizzas y risottos, combinando sabores y tradiciones. Su rica historia y productos frescos la convivierten en una de las mejores gastronomías del mundo.",
+      "dishes": [
+        "Pizza Napolitana",
+        "Osso Buco",
+        "Saltimbocca alla Romana",
+        "Tiramisú",
+        "Cannoli"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "Japón",
+      "reasons": "La cocina japonesa es una oda a la sencillez y pureza de sabores, combinando técnicas ancestrales con presentación meticulosa. Su influencia internacional es significativa, con platos como el sushi y el ramen siendo populares en todo el mundo.",
+      "dishes": [
+        "Sushi y sashimi",
+        "Ramen",
+        "Tempura",
+        "Donburi",
+        "Mochi"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Tailandia",
+      "reasons": "La cocina tailandesa es conocida por su equilibrio de sabores dulces y salados, con hierbas frescas y especias que crean una experiencia sensorial única. Su accesibilidad cotidiana y arraigo social son notables.",
+      "dishes": [
+        "Pad Thai",
+        "Tom Kha Kai",
+        "Khao Pad",
+        "Curry Massaman",
+        "Kaeng Khiao Wan"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "México",
+      "reasons": "La cocina mexicana es rica y variada, con una mezcla de sabores intensos y ingredientes frescos. Su identidad cultural y tradición son fundamentales, con platos que reflejan la historia y el entorno natural del país.",
+      "dishes": [
+        "Burritos",
+        "Quesadillas",
+        "Pozole",
+        "Enchiladas",
+        "Churros"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}

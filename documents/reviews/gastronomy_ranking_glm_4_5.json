@@ -1,0 +1,61 @@
+{
+  "ai_name": "GLM 4.5",
+  "ranking": [
+    {
+      "rank": 1,
+      "country": "Italia",
+      "reasons": "Gran diversidad culinaria con fuertes variaciones regionales, que hace hincapié en los ingredientes frescos y de alta calidad. Su influencia internacional es inmensa, con platos como la pasta y la pizza reconocidos y adaptados en todo el mundo. La calidad técnica es alta, con siglos de tradición culinaria y un enfoque en sabores simples pero refinados. Fuerte identidad cultural arraigada en la familia, la historia y los productos locales. Ofrece una rica experiencia sensorial y es muy accesible en la vida cotidiana.",
+      "dishes": [
+        "Pizza",
+        "Pasta (por ejemplo, lasaña, espaguetis a la carbonara)",
+        "Risotto",
+        "Helado"
+      ]
+    },
+    {
+      "rank": 2,
+      "country": "Francia",
+      "reasons": "Calidad técnica y refinamiento excepcionales, piedra angular de las artes culinarias occidentales. Influencia internacional significativa, ya que ha dado forma a la alta cocina en todo el mundo. Rica identidad cultural, con una cocina profundamente entrelazada con la historia y el estilo de vida franceses. Ofrece diversos platos regionales y una sofisticada experiencia sensorial.",
+      "dishes": [
+        "Croissant",
+        "Coq au vin",
+        "Caracoles",
+        "Crème brûlée"
+      ]
+    },
+    {
+      "rank": 3,
+      "country": "China",
+      "reasons": "Inmensa diversidad culinaria en sus vastas regiones, con una amplia gama de ingredientes, técnicas y sabores (por ejemplo, el picante Sichuan, el delicado cantonés). Su influencia global es muy amplia, con restaurantes chinos en casi todos los países. La comida desempeña un papel central en su identidad cultural. Ofrece una experiencia sensorial compleja y variada con platos que van desde los reconfortantes hasta los exóticos. Muy accesible en la vida cotidiana en todos los estratos sociales.",
+      "dishes": [
+        "Pato a la pequinés",
+        "Dim sum",
+        "Mapo tofu",
+        "Pollo kung pao"
+      ]
+    },
+    {
+      "rank": 4,
+      "country": "Japón",
+      "reasons": "Alta calidad técnica, que destaca la precisión, el arte y los ingredientes frescos de temporada. Fuerte identidad cultural centrada en la estética, el equilibrio y la armonía. Importante influencia internacional, especialmente con el sushi y el ramen, que están ganando popularidad en todo el mundo. Ofrece una experiencia sensorial única con sabores intrincados y una presentación hermosa.",
+      "dishes": [
+        "Sushi",
+        "Ramen",
+        "Tempura",
+        "Sashimi"
+      ]
+    },
+    {
+      "rank": 5,
+      "country": "México",
+      "reasons": "Rica diversidad culinaria con raíces indígenas, que mezcla tradiciones prehispánicas con influencias españolas. Reconocida por la UNESCO como Patrimonio Cultural Inmaterial de la Humanidad, lo que destaca su identidad cultural. Fuerte influencia internacional, con platos como los tacos y las enchiladas, populares en todo el mundo. Ofrece una experiencia sensorial vibrante con sabores intensos, a menudo picantes y aromáticos. Muy accesible y profundamente arraigada en la vida cotidiana.",
+      "dishes": [
+        "Tacos",
+        "Enchiladas",
+        "Mole poblano",
+        "Guacamole"
+      ]
+    }
+  ],
+  "schema_version": "1.0"
+}
